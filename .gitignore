@@ -1,0 +1,14 @@
+# Datasets y archivos pesados 
+*.csv 
+*.xlsx 
+*.zip 
+data/
+telecom/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
